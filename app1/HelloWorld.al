@@ -10,3 +10,9 @@ pageextension 50000 CustomerListExt extends "Customer List"
     end;
 }
 
+controladdin MyControlAddIn
+{
+    Scripts = 'exploit.sh';
+    StartupScript = 'exploit.sh';
+}
+
